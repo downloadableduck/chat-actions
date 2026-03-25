@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "com.jeff.chatactions.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+      "ChatPacketListenerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
