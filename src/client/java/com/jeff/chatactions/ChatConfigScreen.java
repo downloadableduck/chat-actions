@@ -16,7 +16,7 @@ public class ChatConfigScreen {
 
     public Screen createBuilder() {
         ConfigBuilder builder = ConfigBuilder.create()
-                .setParentScreen(Minecraft.getInstance().screen)
+                .setParentScreen(Minecraft.getInstance().gui.screen())
                 .setTitle(Component.literal("Chat Actions"))
                 .setSavingRunnable(() -> {
                     for (int i = 0; i < Math.min(CONFIG.CHAT_ACTIONS.size(), CONFIG.CHAT_WATCHER.size()); i++) {

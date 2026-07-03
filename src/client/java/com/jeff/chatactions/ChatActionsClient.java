@@ -53,7 +53,7 @@ public class ChatActionsClient implements ClientModInitializer {
 
         ClientTickEvents.END_CLIENT_TICK.register((_) -> {
             if (keyMapping.consumeClick()) {
-                Minecraft.getInstance().setScreen(new ChatConfigScreen().createBuilder());
+                Minecraft.getInstance().gui.setScreen(new ChatConfigScreen().createBuilder());
             }
             minumum = Math.min(CONFIG.CHAT_ACTIONS.size(), CONFIG.CHAT_WATCHER.size());
         });
