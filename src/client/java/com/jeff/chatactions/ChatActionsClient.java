@@ -17,10 +17,8 @@ import net.minecraft.network.protocol.game.ClientboundSetTitleTextPacket;
 import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
-import org.lwjgl.glfw.GLFW;
 
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
 
 import static com.jeff.chatactions.ChatActions.MOD_ID;
@@ -46,8 +44,8 @@ public class ChatActionsClient implements ClientModInitializer {
 
         keyMapping = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "Open Chat Actions Screen",
-                InputConstants.Type.KEYSYM,
-                GLFW.GLFW_KEY_I,
+                InputConstants.Type.KEYBOARD,
+                InputConstants.KEY_I,
                 CATEGORY
         ));
 
